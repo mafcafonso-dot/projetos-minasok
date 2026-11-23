@@ -37,6 +37,12 @@ header .in{max-width:1080px;margin:0 auto;height:var(--barra);display:flex;align
 .abas button[aria-selected="true"]{background:var(--branco);color:var(--azul)}
 .abas button:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
 
+.voltar{display:inline-flex;align-items:center;gap:4px;height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.45);border-radius:10px;color:#fff;text-decoration:none;font:500 15px var(--body);white-space:nowrap;flex:none}
+.voltar:hover{background:rgba(255,255,255,.12)}
+.voltar:focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.voltar .vc{display:none}
+header .abas{margin-left:auto}
+@media (max-width:560px){.voltar{padding:0 10px}.voltar .vt{display:none}.voltar .vc{display:inline}.nome small{display:none}.nome{font-size:22px}.abas button{padding:0 12px}}
 /* aba apresentação */
 .apres .in{max-width:1080px;margin:0 auto;padding-block:64px 80px;display:grid;gap:80px}
 .intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:64px;align-items:center}
@@ -138,6 +144,7 @@ footer{color:var(--suave);font-size:13px;padding-block:24px 40px;max-width:1080p
       <button id="tab-apres" role="tab" aria-controls="apres" aria-selected="true">Conheça</button>
       <button id="tab-app" role="tab" aria-controls="app" aria-selected="false">Simular</button>
     </div>
+    <a class="voltar" href="https://www.minasok.com.br" aria-label="Voltar ao site da Minas Ok"><span aria-hidden="true">←</span><span class="vt"> Voltar ao site</span><span class="vc"> Site</span></a>
   </div>
 </header>
 
